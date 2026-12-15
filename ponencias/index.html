@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ponencias y Publicaciones de Karen Arias · Zynthea Solutions</title>
+<meta name="description" content="Ponencia de Karen Arias en SmartTech-IC 2026, conferencia internacional en Quito: segmentación automática de tumores de mama en DCE-MRI con nnU-Net y ResEncXL.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://karenariasbme.github.io/KarenArias/ponencias/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ponencias y Publicaciones de Karen Arias · Zynthea Solutions">
+<meta property="og:description" content="Ponencia de Karen Arias en SmartTech-IC 2026, conferencia internacional en Quito: segmentación automática de tumores de mama en DCE-MRI con nnU-Net y ResEncXL.">
+<meta property="og:url" content="https://karenariasbme.github.io/KarenArias/ponencias/">
+<meta property="og:image" content="https://karenariasbme.github.io/KarenArias/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zynthea Solutions: IA, automatización e ingeniería biomédica. Chatbots, agentes de IA y sistemas para talleres y lavadoras.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://karenariasbme.github.io/KarenArias/og-image.png">
+<meta property="og:locale" content="es_EC">
+<meta property="og:site_name" content="Zynthea Solutions">
+<link rel="icon" href="/KarenArias/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/KarenArias/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/KarenArias/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/KarenArias/assets/site.css">
+<style>
+  /* ---------- PONENCIAS + LIGHTBOX (solo Ponencias) ---------- */
+  .talk + .talk{margin-top:64px;}
+  .talk-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto 1fr auto;grid-template-areas:"main body" "tags body" "tags actions";gap:18px 36px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:30px;}
+  .talk-main{grid-area:main;}
+  .talk-body{grid-area:body;}
+  .talk a[data-lightbox]{display:block;cursor:zoom-in;}
+  .talk a[data-lightbox]:focus-visible,.lightbox button:focus-visible{outline:3px solid var(--pulse);outline-offset:3px;}
+  .talk-main img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);}
+  .talk a.talk-proof[data-lightbox]{display:flex;align-items:center;gap:16px;margin-top:16px;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);transition:border-color .2s;}
+  .talk .talk-proof:hover{border-color:var(--pulse);}
+  .talk-proof img{width:120px;height:auto;flex-shrink:0;border:1px solid var(--line);border-radius:4px;}
+  .talk-proof b{display:block;font-family:var(--font-m);font-size:13px;font-weight:500;color:var(--teal);}
+  .talk-proof small{font-size:13px;color:var(--ink-soft);}
+  .talk-badge{display:inline-block;font-family:var(--font-m);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--pulse-soft);color:var(--teal);padding:5px 10px;border-radius:3px;}
+  .talk-title{font-family:var(--font-d);font-weight:600;font-size:clamp(20px,2.3vw,25px);line-height:1.28;color:var(--teal);margin-top:14px;overflow-wrap:break-word;}
+  .talk-authors{font-size:14.5px;color:var(--ink-soft);margin-top:10px;}
+  .talk-authors b{font-weight:600;color:var(--ink);}
+  .talk-status{font-family:var(--font-m);font-size:12.5px;color:var(--teal);margin-top:10px;}
+  .talk-data{margin-top:16px;border-top:1px solid var(--line);}
+  .talk-data div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px;}
+  .talk-data dt{font-family:var(--font-m);font-size:12.5px;line-height:21px;color:var(--ink-soft);}
+  .talk-summary{font-size:14.5px;color:var(--ink-soft);margin-top:16px;}
+  .talk-tags{grid-area:tags;display:flex;flex-wrap:wrap;gap:8px;}
+  .talk-actions{grid-area:actions;display:flex;flex-wrap:wrap;gap:12px;}
+  .talk-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px;}
+  .talk-gallery img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--line);}
+  .talk-gallery figcaption{font-size:13px;color:var(--ink-soft);margin-top:8px;}
+  .lightbox{position:fixed;inset:0;z-index:300;background:rgba(14,31,27,.94);display:none;align-items:center;justify-content:center;padding:64px 72px;}
+  .lightbox.open{display:flex;}
+  .lightbox figure{display:flex;flex-direction:column;align-items:center;max-width:100%;max-height:100%;min-height:0;}
+  .lightbox img{max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;border-radius:6px;}
+  .lightbox figcaption{color:var(--paper);font-size:14px;text-align:center;margin-top:12px;}
+  .lightbox button{position:absolute;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(14,31,27,.7);color:#fff;font-size:24px;line-height:1;cursor:pointer;}
+  .lightbox-close{top:12px;right:14px;}
+  .lightbox-prev{left:14px;top:calc(50% - 22px);}
+  .lightbox-next{right:14px;top:calc(50% - 22px);}
+  @media (max-width:1020px){
+    .talk-card{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"main" "body" "tags" "actions";gap:20px;}
+  }
+  @media (max-width:860px){
+    .talk-card{padding:18px;}
+    .talk-gallery{grid-template-columns:minmax(0,1fr);}
+    .lightbox{padding:64px 12px 76px;}
+    .lightbox-prev,.lightbox-next{top:auto;bottom:16px;}
+    .lightbox-prev{left:calc(50% - 54px);}
+    .lightbox-next{right:calc(50% - 54px);}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Event",
+      "@id": "https://karenariasbme.github.io/KarenArias/ponencias/#smarttech-ic-2026",
+      "name": "SmartTech-IC 2026: 5th International Conference on Smart Technologies, Systems and Applications",
+      "description": "Conferencia internacional sobre tecnologías, sistemas y aplicaciones inteligentes, organizada por la Universidad Politécnica Salesiana en Quito, Ecuador.",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-03",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://www.smartechic.org/",
+      "image": [
+        "https://karenariasbme.github.io/KarenArias/assets/img/smarttech2026/smarttech2026-04-auditorio-conferencia-web.webp"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Universidad Politécnica Salesiana, Campus El Girón",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Quito",
+          "addressCountry": "EC"
+        }
+      },
+      "organizer": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Politécnica Salesiana",
+        "url": "https://www.ups.edu.ec/"
+      },
+      "subEvent": {
+        "@type": "Event",
+        "name": "Ponencia: A Hybrid nnU-Net and ResEncXL Multiphasic Framework for Automated Breast Tumor Segmentation in DCE-MRI",
+        "startDate": "2026-12-02T15:10:00-05:00",
+        "endDate": "2026-12-02T15:30:00-05:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "url": "https://smartechic.vercel.app/",
+        "image": [
+          "https://karenariasbme.github.io/KarenArias/assets/img/smarttech2026/smarttech2026-01-ponencia-dataset-mama-mia-web.webp"
+        ],
+        "location": {
+          "@type": "Place",
+          "name": "Auditorio Cándido Rada, Universidad Politécnica Salesiana, Campus El Girón",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Quito",
+            "addressCountry": "EC"
+          }
+        },
+        "performer": {
+          "@type": "Person",
+          "name": "Karen Arias Jauregui",
+          "url": "https://karenariasbme.github.io/KarenArias/",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Politécnica Salesiana"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/karen-arias-3723492a7/"
+          ]
+        },
+        "workFeatured": {
+          "@id": "https://karenariasbme.github.io/KarenArias/ponencias/#paper-187"
+        }
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://karenariasbme.github.io/KarenArias/ponencias/#paper-187",
+      "headline": "A Hybrid nnU-Net and ResEncXL Multiphasic Framework for Automated Breast Tumor Segmentation in DCE-MRI",
+      "name": "A Hybrid nnU-Net and ResEncXL Multiphasic Framework for Automated Breast Tumor Segmentation in DCE-MRI",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Karen Arias Jauregui",
+          "url": "https://karenariasbme.github.io/KarenArias/",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad Politécnica Salesiana"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/karen-arias-3723492a7/"
+          ]
+        },
+        {
+          "@type": "Person",
+          "name": "Fabián R. Narváez"
+        }
+      ],
+      "inLanguage": "en",
+      "creativeWorkStatus": "Accepted",
+      "abstract": "Framework híbrido nnU-Net + ResEncXL multifase que segmenta automáticamente tumores de mama en DCE-MRI como segunda lectura para el radiólogo. Evaluado en MAMA-MIA: 1.506 casos, 4 colecciones TCIA y más de 20 hospitales.",
+      "keywords": [
+        "nnU-Net",
+        "ResEncXL",
+        "Deep Learning",
+        "Segmentación",
+        "DCE-MRI",
+        "Smart Health"
+      ],
+      "image": "https://karenariasbme.github.io/KarenArias/assets/img/smarttech2026/smarttech2026-01-ponencia-dataset-mama-mia-web.webp",
+      "url": "https://karenariasbme.github.io/KarenArias/ponencias/#paper-187"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="/KarenArias/">
+      <svg class="logo-mark" viewBox="0 0 26 26"><path class="ecg-path" d="M0,15 L6,15 L8,6 L11,22 L14,15 L26,15" /></svg>
+      Zynthea Solutions
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/KarenArias/servicios/">Servicios</a>
+      <a href="/KarenArias/proyectos/">Proyectos</a>
+      <a href="/KarenArias/ponencias/" aria-current="page">Ponencias</a>
+      <a href="/KarenArias/experiencia/">Experiencia</a>
+      <a href="/KarenArias/certificaciones/">Certificaciones</a>
+      <a href="/KarenArias/">Sobre mí</a>
+      <a href="/KarenArias/contacto/">Contacto</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/593967857347?text=Hola%20Karen%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener">Cotizar</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Ponencias</div>
+        <h1 class="page-title">Ponencias y Publicaciones</h1>
+        <p>Investigación en ingeniería biomédica e imagen médica, presentada en congresos internacionales.</p>
+      </div>
+
+      <!--
+        PARA AGREGAR OTRA PONENCIA:
+        1. Copia todo el bloque <article class="talk"> ... </article> y pégalo encima de este (la más reciente va primero).
+        2. Cambia el id, las imágenes (assets/img/nombre-del-evento/), los textos y los enlaces.
+           En cada <img>, width y height deben ser las medidas reales del archivo.
+        3. Duplica también Event y ScholarlyArticle en el bloque JSON-LD del <head>.
+        El visor de imágenes funciona solo: basta con que el enlace tenga data-lightbox.
+      -->
+
+      <!-- PONENCIA: SmartTech-IC 2026 -->
+      <article class="talk" id="paper-187">
+        <div class="talk-card">
+          <div class="talk-main">
+            <a href="/KarenArias/assets/img/smarttech2026/smarttech2026-01-ponencia-dataset-mama-mia-web.webp" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-01-ponencia-dataset-mama-mia-web.webp" alt="Karen Arias expone el dataset MAMA-MIA durante su ponencia en SmartTech-IC 2026" width="1600" height="1200" loading="lazy">
+            </a>
+            <a class="talk-proof" href="/KarenArias/assets/img/smarttech2026/smarttech2026-06-ficha-programa-oficial.png" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-06-ficha-programa-oficial.png" alt="Ficha de la ponencia en el programa oficial de SmartTech-IC 2026, ID 187" width="780" height="824" loading="lazy">
+              <span><b>Programa oficial · ID 187</b><small>Ver la ficha de la ponencia</small></span>
+            </a>
+          </div>
+          <div class="talk-body">
+            <span class="talk-badge">Ponente · Conferencia Internacional</span>
+            <h2 class="talk-title" lang="en">A Hybrid nnU-Net and ResEncXL Multiphasic Framework for Automated Breast Tumor Segmentation in DCE-MRI</h2>
+            <p class="talk-authors"><b>Karen Arias Jauregui</b>, Fabián R. Narváez</p>
+            <p class="talk-status">Ponencia presentada · Paper aceptado</p>
+            <!--
+              CUANDO SALGA LA PUBLICACIÓN:
+              1. Cambia el texto de arriba por "Ponencia presentada · Paper publicado".
+              2. Agrega este botón dentro de talk-actions:
+                 <a class="btn btn-ghost" href="https://doi.org/AQUI-EL-DOI" target="_blank" rel="noopener">Leer el paper</a>
+              3. En el JSON-LD del <head>, dentro de ScholarlyArticle: cambia creativeWorkStatus a "Published"
+                 y agrega "sameAs": "https://doi.org/AQUI-EL-DOI", "datePublished" y "publisher".
+            -->
+            <dl class="talk-data">
+              <div><dt>Evento</dt><dd>SmartTech-IC 2026, <span lang="en">5th International Conference on Smart Technologies, Systems and Applications</span></dd></div>
+              <div><dt>Sesión</dt><dd>Session V · Track Smart Health</dd></div>
+              <div><dt>Fecha</dt><dd><time datetime="2026-12-02T15:10-05:00">2 de diciembre de 2026, <span style="white-space:nowrap">15:10–15:30</span></time></dd></div>
+              <div><dt>Lugar</dt><dd>Auditorio Cándido Rada, Universidad Politécnica Salesiana, Campus El Girón, Quito</dd></div>
+            </dl>
+            <p class="talk-summary">Framework híbrido multifase que segmenta automáticamente tumores de mama en DCE-MRI, como segunda lectura para el radiólogo. Evaluado en MAMA-MIA: 1.506 casos, 4 colecciones TCIA y más de 20 hospitales.</p>
+          </div>
+          <div class="talk-tags"><span class="tag">nnU-Net</span><span class="tag">ResEncXL</span><span class="tag">Deep Learning</span><span class="tag">Segmentación</span><span class="tag">DCE-MRI</span><span class="tag">Smart Health</span></div>
+          <div class="talk-actions">
+            <a class="btn btn-primary" href="https://smartechic.vercel.app/" target="_blank" rel="noopener">Ver en programa oficial</a>
+            <a class="btn btn-ghost" href="https://www.smartechic.org/" target="_blank" rel="noopener">Sitio del congreso</a>
+          </div>
+        </div>
+        <div class="talk-gallery">
+          <figure>
+            <a href="/KarenArias/assets/img/smarttech2026/smarttech2026-05-entrega-certificado-web.webp" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-05-entrega-certificado-web.webp" alt="Entrega de certificado de ponente en SmartTech-IC 2026" width="1600" height="896" loading="lazy">
+            </a>
+            <figcaption>Entrega del certificado de ponente</figcaption>
+          </figure>
+          <figure>
+            <a href="/KarenArias/assets/img/smarttech2026/smarttech2026-04-auditorio-conferencia-web.webp" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-04-auditorio-conferencia-web.webp" alt="Auditorio con asistentes durante la ponencia de Karen Arias en SmartTech-IC 2026" width="1600" height="896" loading="lazy">
+            </a>
+            <figcaption>Auditorio Cándido Rada durante la ponencia</figcaption>
+          </figure>
+          <figure>
+            <a href="/KarenArias/assets/img/smarttech2026/smarttech2026-02-ponencia-trabajos-relacionados-web.webp" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-02-ponencia-trabajos-relacionados-web.webp" alt="Karen Arias presenta la comparación de trabajos relacionados en segmentación de tumores de mama" width="1600" height="1200" loading="lazy">
+            </a>
+            <figcaption>Trabajos relacionados y brechas identificadas</figcaption>
+          </figure>
+          <figure>
+            <a href="/KarenArias/assets/img/smarttech2026/smarttech2026-03-ponencia-dce-mri-web.webp" target="_blank" rel="noopener" data-lightbox>
+              <img src="/KarenArias/assets/img/smarttech2026/smarttech2026-03-ponencia-dce-mri-web.webp" alt="Karen Arias explica cómo actúa el contraste en el diagnóstico por DCE-MRI" width="1600" height="896" loading="lazy">
+            </a>
+            <figcaption>Cómo actúa el contraste en DCE-MRI</figcaption>
+          </figure>
+        </div>
+      </article>
+      <!-- FIN PONENCIA: SmartTech-IC 2026 -->
+
+    </div>
+  </section>
+</main>
+
+<a class="wa-float" href="https://wa.me/593967857347?text=Hola%20Karen%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20servicios" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1.1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>© 2026 Zynthea Solutions — Karen Arias, Ingeniería Biomédica</span>
+    <a href="mailto:karenarias.bme@gmail.com">karenarias.bme@gmail.com</a>
+    <span class="foot-legal">Talleres: <a href="https://karenariasbme.github.io/zynthea-talleres/privacidad.html">Privacidad</a> · <a href="https://karenariasbme.github.io/zynthea-talleres/terminos.html">Términos</a> &nbsp;|&nbsp; Lavadoras: <a href="https://karenariasbme.github.io/zynthea-lavadoras/privacidad.html">Privacidad</a> · <a href="https://karenariasbme.github.io/zynthea-lavadoras/terminos.html">Términos</a></span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="lightbox-close" type="button" aria-label="Cerrar">&times;</button>
+  <button class="lightbox-prev" type="button" aria-label="Imagen anterior">&lsaquo;</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lightbox-next" type="button" aria-label="Imagen siguiente">&rsaquo;</button>
+</div>
+
+<script src="/KarenArias/assets/site.js"></script>
+<script>
+  // Lightbox: recorre las imágenes con data-lightbox de cada ponencia (sin JS, el enlace abre la imagen en otra pestaña)
+  (function(){
+    var box = document.getElementById('lightbox'), big = box.querySelector('img'), cap = box.querySelector('figcaption');
+    var buttons = box.querySelectorAll('button'), items = [], pos = 0, opener = null;
+    function show(i){
+      pos = (i + items.length) % items.length;
+      var alt = items[pos].querySelector('img').alt;
+      big.src = items[pos].href; big.alt = alt; cap.textContent = alt;
+    }
+    function close(){
+      if (!box.classList.contains('open')) return;
+      box.classList.remove('open'); document.body.style.overflow = '';
+      if (opener) opener.focus();
+    }
+    document.querySelectorAll('.talk').forEach(function(talk){
+      var links = Array.prototype.slice.call(talk.querySelectorAll('[data-lightbox]'));
+      links.forEach(function(a, i){
+        a.addEventListener('click', function(e){
+          e.preventDefault();
+          items = links; opener = a; show(i);
+          box.classList.add('open'); document.body.style.overflow = 'hidden';
+          buttons[0].focus();
+        });
+      });
+    });
+    box.addEventListener('click', function(e){
+      if (e.target.closest('.lightbox-prev')) show(pos - 1);
+      else if (e.target.closest('.lightbox-next')) show(pos + 1);
+      else if (e.target !== big) close();
+    });
+    document.addEventListener('keydown', function(e){
+      if (!box.classList.contains('open')) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(pos - 1);
+      else if (e.key === 'ArrowRight') show(pos + 1);
+      else if (e.key === 'Tab'){
+        // El foco se queda dentro del visor
+        var n = Array.prototype.indexOf.call(buttons, document.activeElement);
+        e.preventDefault();
+        buttons[(n + (e.shiftKey ? -1 : 1) + buttons.length) % buttons.length].focus();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>

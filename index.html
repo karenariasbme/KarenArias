@@ -61,6 +61,9 @@
   #habilidades .skill-card h4{display:flex;align-items:center;gap:10px;font-family:var(--font-m);font-size:12.5px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--pulse);}
   #habilidades .skill-icon{width:22px;height:22px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
   #habilidades .about-tags{margin-top:16px;}
+  #habilidades .skill-groups{display:grid;grid-template-columns:2fr 1fr 1fr;gap:20px 28px;margin-top:18px;}
+  #habilidades .skill-groups h5{font-family:var(--font-b);font-size:13px;font-weight:600;color:var(--ink-soft);}
+  #habilidades .skill-groups .about-tags{margin-top:10px;}
   #habilidades .skills-lang{margin-top:22px;font-size:13.5px;color:var(--ink-soft);}
   #habilidades .skills-lang b{font-weight:500;color:var(--teal);}
   #habilidades .skill-card:last-child:nth-child(odd){grid-column:span 2;}
@@ -70,7 +73,7 @@
   .about-area{font-size:18px;margin:22px 0 8px;}
   .hero-sub b{font-weight:600;color:var(--teal);}
   @media (max-width:760px){
-    #habilidades .skills-grid{grid-template-columns:minmax(0,1fr);}
+    #habilidades .skills-grid,#habilidades .skill-groups{grid-template-columns:minmax(0,1fr);}
     #habilidades .skill-card:last-child:nth-child(odd){grid-column:auto;}
   }
 </style>
@@ -169,8 +172,25 @@
         </div>
         <div class="skill-card">
           <h4><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="12" r="4"/></svg><span>Imagen médica</span></h4>
-          <div class="about-tags">
-            <span class="tag">PyTorch</span><span class="tag">nnU-Net</span><span class="tag">ResEncXL</span><span class="tag">Segmentación 3D</span><span class="tag">Clasificación</span><span class="tag">DCE-MRI</span>
+          <div class="skill-groups">
+            <div>
+              <h5>Modalidades</h5>
+              <div class="about-tags">
+                <span class="tag">DCE-MRI</span><span class="tag">Resonancia magnética (T1, T2, difusión)</span><span class="tag">Tomografía (TC)</span><span class="tag">Radiografía (RX)</span><span class="tag">Mamografía</span>
+              </div>
+            </div>
+            <div>
+              <h5>Técnicas</h5>
+              <div class="about-tags">
+                <span class="tag">Segmentación 3D</span><span class="tag">Clasificación</span>
+              </div>
+            </div>
+            <div>
+              <h5>Herramientas</h5>
+              <div class="about-tags">
+                <span class="tag">PyTorch</span><span class="tag">nnU-Net</span><span class="tag">ResEncXL</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -189,9 +209,9 @@
           </div>
         </div>
         <div class="skill-card">
-          <h4><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg><span>Lenguajes de programación</span></h4>
+          <h4><svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg><span>Lenguajes y desarrollo web</span></h4>
           <div class="about-tags">
-            <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">C++</span><span class="tag">SQL</span>
+            <span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">C++</span><span class="tag">SQL</span><span class="tag">HTML5</span><span class="tag">CSS3</span>
           </div>
         </div>
         <div class="skill-card">

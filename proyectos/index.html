@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Proyectos de IA en imágenes médicas · Zynthea Solutions</title>
-<meta name="description" content="Proyectos de Zynthea Solutions: deep learning en imágenes médicas y segmentación de nódulos mamarios en resonancia DCE-MRI del desafío internacional MAMA-MIA.">
+<title>Proyectos de ingeniería biomédica, IA y automatización · Zynthea</title>
+<meta name="description" content="Proyectos de Karen Arias: segmentación de tumores de mama en DCE-MRI y clasificación de imágenes radiográficas, además de sistemas web y automatización en Python.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://karenariasbme.github.io/KarenArias/proyectos/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Proyectos de IA en imágenes médicas · Zynthea Solutions">
-<meta property="og:description" content="Proyectos de Zynthea Solutions: deep learning en imágenes médicas y segmentación de nódulos mamarios en resonancia DCE-MRI del desafío internacional MAMA-MIA.">
+<meta property="og:title" content="Proyectos de ingeniería biomédica, IA y automatización · Zynthea">
+<meta property="og:description" content="Proyectos de Karen Arias: segmentación de tumores de mama en DCE-MRI y clasificación de imágenes radiográficas, además de sistemas web y automatización en Python.">
 <meta property="og:url" content="https://karenariasbme.github.io/KarenArias/proyectos/">
-<meta property="og:image" content="https://karenariasbme.github.io/KarenArias/og-image.png">
+<meta property="og:image" content="https://karenariasbme.github.io/KarenArias/og-image-areas.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zynthea Solutions: IA, automatización e ingeniería biomédica. Chatbots, agentes de IA y sistemas para talleres y lavadoras.">
+<meta property="og:image:alt" content="Zynthea Solutions: Ingeniería Biomédica, IA y Automatización. Equipos médicos, imagen médica y agentes de IA.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://karenariasbme.github.io/KarenArias/og-image.png">
+<meta name="twitter:image" content="https://karenariasbme.github.io/KarenArias/og-image-areas.png">
 <meta property="og:locale" content="es_EC">
 <meta property="og:site_name" content="Zynthea Solutions">
 <link rel="icon" href="/KarenArias/favicon-32.png" sizes="32x32" type="image/png">
@@ -36,6 +36,12 @@
   .acc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
   .acc-chips span{font-family:var(--font-m);font-size:12.5px;border:1px solid var(--teal-line);background:#0C2A24;color:var(--paper);padding:6px 11px;border-radius:3px;}
   .acc-body{min-width:0;}
+  .acc-body.acc-body-text{grid-template-columns:minmax(0,1fr);}
+  .acc-body-text p{max-width:720px;}
+  .acc-static{padding:26px 30px;}
+  .acc-link{display:inline-block;margin-top:20px;font-family:var(--font-m);font-size:13px;color:var(--paper);border-bottom:1px solid var(--pulse);padding-bottom:2px;}
+  .acc-link:hover{color:var(--pulse);}
+  .zoom-link + .zoom-link{margin-top:16px;}
   .acc-body > *{min-width:0;}
   .zoom-link{display:block;cursor:zoom-in;}
   .zoom-link img{width:100%;height:auto;border-radius:4px;}
@@ -46,6 +52,7 @@
   .lightbox-close{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:24px;line-height:1;cursor:pointer;}
   @media (max-width:860px){
     .acc-visual.acc-visual-full{padding:0;background:none;}
+    .acc-static{padding:22px;}
   }
 </style>
 </head>
@@ -80,9 +87,10 @@
         <p>Cada tarjeta se despliega con el detalle completo. Ábrelas para ver el enfoque, el periodo y los resultados.</p>
       </div>
 
+      <h2 class="area-title">Ingeniería Biomédica · Imagen médica</h2>
       <div class="accordion">
 
-        <!-- PROYECTO 01 (destacado) -->
+        <!-- PROYECTO 01 -->
         <details class="acc-item" open>
           <summary>
             <div class="acc-title">
@@ -106,51 +114,107 @@
                 <span>Python</span><span>PyTorch</span><span>nnU-Net</span><span>ResEncXL</span><span>Imagen médica 3D</span>
               </div>
               <div class="acc-meta">
+                <div>RESULTADO<b>Dice 0.7934 en MAMA-MIA</b></div>
                 <div>PERIODO<b>Oct 2025 – Feb 2026</b></div>
+                <div>LUGAR<b>Quito, Ecuador</b></div>
               </div>
             </div>
             <div class="acc-visual acc-visual-full">
               <a class="zoom-link" href="/KarenArias/assets/img/proyectos/segmentacion-dce-mri-arquitectura.png" target="_blank" rel="noopener" data-lightbox>
                 <img src="/KarenArias/assets/img/proyectos/segmentacion-dce-mri-arquitectura.webp" alt="Arquitectura del pipeline: nnU-Net 3D y ResEncXL, ensemble de logits y post-procesamiento con filtrado de componentes y selección multifocal" loading="lazy" width="1600" height="1034">
               </a>
-              <span class="zoom-hint">Clic en la imagen para ampliar</span>
+              <a class="zoom-link" href="/KarenArias/mama-mia-resultados.jpg" target="_blank" rel="noopener" data-lightbox>
+                <img src="/KarenArias/mama-mia-resultados.webp" width="1600" height="1052" alt="Comparación de segmentación de nódulos mamarios en DCE-MRI: Ground Truth, nnU-Net, ResEncXL y modelo ensamblado" loading="lazy">
+              </a>
+              <span class="zoom-hint">Clic en las imágenes para ampliar</span>
             </div>
           </div>
         </details>
 
-        <!-- PROYECTO 02 -->
+        <!--
+          PROYECTO 02
+          CUANDO TENGAS LOS DATOS: agrega aquí el modelo, el dataset y los resultados
+          (copia el bloque acc-body del proyecto 01 y cambia este <div class="acc-item"> por <details class="acc-item" open>).
+        -->
+        <div class="acc-item acc-static">
+          <div class="acc-title">
+            <span class="acc-num">02</span>
+            <span>Clasificación de imágenes radiográficas (RX de tórax, cráneo y otras regiones)</span>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="area-title">IA y Automatización</h2>
+      <div class="accordion">
+
+        <!-- PROYECTO 03 -->
         <details class="acc-item" open>
           <summary>
             <div class="acc-title">
-              <span class="acc-num">02</span>
-              <span>Segmentación automática de nódulos mamarios en imágenes DCE-MRI</span>
+              <span class="acc-num">03</span>
+              <span>Sistema para Talleres Mecánicos</span>
             </div>
             <span class="acc-icon">+</span>
           </summary>
-          <div class="acc-body">
+          <div class="acc-body acc-body-text">
             <div>
-              <p>Investigación de aprendizaje profundo enfocada en apoyar la detección temprana de cáncer de mama, desarrollada a partir del desafío internacional MAMA-MIA de segmentación de imágenes médicas mediante inteligencia artificial.</p>
-              <div class="acc-meta">
-                <div>PERIODO<b>Oct 2025 – Feb 2026</b></div>
-                <div>LUGAR<b>Quito, Ecuador</b></div>
-                <div>ENFOQUE<b>Deep learning en salud</b></div>
+              <div class="acc-label">Aplicación web</div>
+              <p>Aplicación web para talleres: clientes, vehículos, órdenes de trabajo con código automático e historial por placa. Cada taller accede solo a sus propios datos.</p>
+              <div class="acc-chips">
+                <span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span>
               </div>
+              <a class="acc-link" href="/KarenArias/talleres/">Ver el sistema →</a>
             </div>
-            <div class="acc-visual acc-visual-full">
-              <a class="zoom-link" href="/KarenArias/mama-mia-resultados.jpg" target="_blank" rel="noopener" data-lightbox>
-                <img src="/KarenArias/mama-mia-resultados.webp" width="1600" height="1052" alt="Comparación de segmentación de nódulos mamarios en DCE-MRI: Ground Truth, nnU-Net, ResEncXL y modelo ensamblado" loading="lazy">
-              </a>
-              <span class="zoom-hint">Clic en la imagen para ampliar</span>
+          </div>
+        </details>
+
+        <!-- PROYECTO 04 -->
+        <details class="acc-item" open>
+          <summary>
+            <div class="acc-title">
+              <span class="acc-num">04</span>
+              <span>Sistema para Lavadoras y Lubricadoras</span>
+            </div>
+            <span class="acc-icon">+</span>
+          </summary>
+          <div class="acc-body acc-body-text">
+            <div>
+              <div class="acc-label">Aplicación web</div>
+              <p>Aplicación web para controlar el stock de aceites y filtros, con aviso de stock bajo, cambios de aceite por marca y modelo y exportación a Excel.</p>
+              <div class="acc-chips">
+                <span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span>
+              </div>
+              <a class="acc-link" href="/KarenArias/lavadoras/">Ver el sistema →</a>
+            </div>
+          </div>
+        </details>
+
+        <!-- PROYECTO 05 -->
+        <details class="acc-item" open>
+          <summary>
+            <div class="acc-title">
+              <span class="acc-num">05</span>
+              <span>Bot de licitaciones</span>
+            </div>
+            <span class="acc-icon">+</span>
+          </summary>
+          <div class="acc-body acc-body-text">
+            <div>
+              <div class="acc-label">Automatización</div>
+              <p>Bot en Python que revisa a diario procesos de contratación pública en SERCOP y Licita.ec y genera un reporte de oportunidades.</p>
+              <div class="acc-chips">
+                <span>Python</span>
+              </div>
             </div>
           </div>
         </details>
 
         <!--
           PARA AGREGAR UN NUEVO PROYECTO:
-          1. Copia todo el bloque <details class="acc-item"> ... </details> de arriba.
-          2. Cambia acc-num a "02", el título, la descripción y los 3 datos de acc-meta.
-          3. Cambia o borra el SVG de acc-visual (puede ser una imagen: <img src="..."> en su lugar).
-          4. Pégalo aquí debajo, antes de que cierre </div> class="accordion".
+          1. Copia un bloque <details class="acc-item"> ... </details> completo.
+          2. Pégalo dentro del accordion de su área (Ingeniería Biomédica o IA y Automatización).
+          3. Cambia el número (acc-num), el título, la descripción y las tecnologías (acc-chips).
         -->
 
       </div>
